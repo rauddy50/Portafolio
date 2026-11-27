@@ -98,7 +98,8 @@ padding: 2% 0% 0% 13%;
     background-color: var(--color-haver);
 }
 .footer{
-    background-color: var(--color-terciario);
+   background-color: #2B1B0E;
+    color: #F5EFE6;
     padding: 24px;
     text-align: center;
     font-family: var(--fuente-montserrat);
