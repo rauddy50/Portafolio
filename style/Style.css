@@ -62,7 +62,9 @@ padding: 2% 0% 0% 13%;
 }
 .contenido{
     font-size: 20px;
-    font-family: var(--fuente-montserrat);}
+    font-family: var(--fuente-montserrat);
+    text-align: justify;
+}
 
 .presentacion-enlaces{
     display: flex;
